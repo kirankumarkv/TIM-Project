@@ -1,0 +1,15 @@
+# Python (Backend) overrides
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/output/
+*.pdf
+*.png
+
+# Node/React (Frontend) overrides
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+
+# System files
+.DS_Store
